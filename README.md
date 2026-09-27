@@ -90,7 +90,7 @@ Probabilistic stock scenario generator running 10,000 Monte Carlo simulations vi
 <tr>
 <td width="50%" valign="top">
 
-#### 🐍 [Battlesnake Engine](https://github.com/OmRanAlot)
+#### 🐍 [Battlesnake Engine](https://github.com/OmRanAlot/njit-battlesnake)
 **C++ · FastAPI · Docker · ctypes**
 
 1st place Battlesnake AI at NJIT 2026 (7-2). Alpha-beta pruning minimax with iterative deepening, bitboard representation, flood fill safety, and Voronoi territory scoring. Compiled to DLL, called via ctypes from a FastAPI server.
